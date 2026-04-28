@@ -1,0 +1,1 @@
+{"error":"internal_error","message":"Migration 9 failed: SQLSTATE[HY000]: General error: 1 duplicate column name: trades_enabled"}[Tue Apr 28 08:43:13 2026] Failed to listen on 0.0.0.0:8000 (reason: Address already in use)

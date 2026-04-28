@@ -1,0 +1,16 @@
+{"error":"internal_error","message":"Migration 9 failed: SQLSTATE[HY000]: General error: 1 duplicate column name: trades_enabled"}[Tue Apr 28 10:39:30 2026] PHP 8.4.16 Development Server (http://0.0.0.0:8000) started
+[Tue Apr 28 10:39:30 2026] 127.0.0.1:35470 Accepted
+[Tue Apr 28 10:39:30 2026] 127.0.0.1:35470 [404]: GET /
+[Tue Apr 28 10:39:30 2026] 127.0.0.1:35470 Closing
+[Tue Apr 28 10:39:36 2026] 127.0.0.1:35484 Accepted
+[Tue Apr 28 10:39:36 2026] 127.0.0.1:35484 [404]: GET /favicon.ico
+[Tue Apr 28 10:39:36 2026] 127.0.0.1:35484 Closing
+[Tue Apr 28 10:39:37 2026] 127.0.0.1:35496 Accepted
+[Tue Apr 28 10:39:37 2026] 127.0.0.1:35496 [200]: GET /api/client/me
+[Tue Apr 28 10:39:37 2026] 127.0.0.1:35496 Closing
+[Tue Apr 28 10:39:41 2026] 127.0.0.1:59398 Accepted
+[Tue Apr 28 10:39:41 2026] 127.0.0.1:59398 [503]: GET /api/health
+[Tue Apr 28 10:39:41 2026] 127.0.0.1:59398 Closing
+[Tue Apr 28 10:39:57 2026] 127.0.0.1:48282 Accepted
+[Tue Apr 28 10:39:57 2026] 127.0.0.1:48282 [200]: GET /api/client/me
+[Tue Apr 28 10:39:57 2026] 127.0.0.1:48282 Closing

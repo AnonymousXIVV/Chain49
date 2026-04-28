@@ -1,0 +1,10 @@
+Applied migrations: (none)
+Current schema version: 6
+Discovered files:
+  - 0001_init.sql
+  - 0002_token_version.sql
+  - 0003_notifications.sql
+  - 0004_team_max_size.sql
+  - 0005_leads.sql
+  - 0006_features.sql
+[Sun Apr 26 11:44:18 2026] Failed to listen on 0.0.0.0:8000 (reason: Address already in use)
